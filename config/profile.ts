@@ -6,13 +6,14 @@ export const siteProfile = {
   displayName: "Sooho",
   email: "soojoon92@gmail.com",
   role: "AI full-stack developer",
-  headline: "생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자",
+  headline: "생성형 AI 기능을 웹·앱 서비스로 만들어 출시하는 AI 풀스택 개발자",
   description:
-    "임베딩 검색, AI 이미지·영상 제작 파이프라인, AI 기능 운영까지 TypeScript 기반으로 웹·앱과 서버를 함께 개발합니다.",
+    "로컬 LLM, AI 이미지·영상 제작, 임베딩 검색을 웹·앱 서비스로 만들고 화면부터 서버, 결제, 배포까지 직접 개발합니다.",
   siteUrl: canonicalBaseUrl,
   capabilities: [
     "Generative AI Service",
     "LLM Content Pipeline",
+    "Local LLM (llama.cpp / Qwen)",
     "Embedding Search / pgvector",
     "ComfyUI",
     "NestJS / PostgreSQL",
@@ -41,5 +42,5 @@ export const siteProfile = {
 export const siteMetadata = {
   title: "신수호 | AI 풀스택 개발자 포트폴리오",
   description:
-    "생성형 AI 콘텐츠 자동화, 임베딩 유사 검색, AI 이미지 서비스와 웹·앱·서버 개발 경험을 정리한 AI 풀스택 개발자 포트폴리오입니다.",
+    "로컬 LLM 학습 서비스, AI 이미지 편집 서비스, 콘텐츠 자동화와 웹·앱·서버 개발 경험을 정리한 AI 풀스택 개발자 포트폴리오입니다.",
 };

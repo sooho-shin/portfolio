@@ -18,7 +18,7 @@ const WorkWrapper = () => {
           <p className="eyebrow">SELECTED WORK</p>
           <h1>생성형 AI를 실제 서비스로 만든 프로젝트 기록입니다.</h1>
           <p className="intro">
-            AI 콘텐츠 자동화와 임베딩 검색부터 웹·앱 화면, 서버, 결제, AI-assisted
+            로컬 LLM, AI 이미지 편집, 콘텐츠 자동화부터 웹·앱 화면, 서버, 결제, AI-assisted
             workflow, 실시간 UI까지 실제 제품 안에서 맡았던 작업을 모았습니다.
           </p>
         </header>
@@ -29,7 +29,7 @@ const WorkWrapper = () => {
             <span>Project cases</span>
           </div>
           <div>
-            <strong>7Y+</strong>
+            <strong>7Y</strong>
             <span>Development career</span>
           </div>
           <div>

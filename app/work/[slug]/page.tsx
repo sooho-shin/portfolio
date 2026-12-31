@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProject, projects } from "@/config/projects";
 import { buildCanonicalUrl } from "@/config/seo";
@@ -59,6 +60,9 @@ export default function WorkDetailPage({ params }: Props) {
 
   return (
     <main style={styles.page}>
+      <Link href="/work" style={styles.backLink}>
+        ← 프로젝트 목록
+      </Link>
       <section style={styles.hero}>
         <p style={styles.eyebrow}>{project.type}</p>
         <h1 style={styles.title}>{project.title}</h1>
@@ -178,6 +182,18 @@ const styles: Record<string, CSSProperties> = {
     fontFamily:
       '"Geist", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
   },
+  backLink: {
+    display: "inline-flex",
+    minHeight: 40,
+    alignItems: "center",
+    border: "1px solid rgb(255 255 255 / 10%)",
+    borderRadius: 8,
+    background: "#262626",
+    color: "#e8e8e8",
+    padding: "8px 12px",
+    marginBottom: 40,
+    fontSize: 13,
+  },
   hero: {
     maxWidth: 820,
     marginBottom: 40,
@@ -194,7 +210,7 @@ const styles: Record<string, CSSProperties> = {
   },
   title: {
     color: "#fafafa",
-    fontSize: 64,
+    fontSize: "clamp(40px, 13vw, 64px)",
     lineHeight: 1.04,
     fontWeight: 800,
     marginBottom: 24,

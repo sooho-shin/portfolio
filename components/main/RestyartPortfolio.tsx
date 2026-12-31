@@ -16,22 +16,22 @@ const sections = [
 ] as const;
 
 const metrics = [
-  { value: "7년+", label: "웹·앱 서비스 개발 경험" },
+  { value: "7년 차", label: "개발 경력 (총 경력 10년)" },
   { value: `${projects.length}개`, label: "이력 기반 대표 프로젝트" },
-  { value: "72만", label: "임베딩한 기출 문항" },
-  { value: "AI", label: "서비스 기능과 개발 검증 루프" },
+  { value: "2개", label: "2026년 하반기 App Store 출시" },
+  { value: "4,700", label: "ComfyUI로 만든 코디 사진 수" },
 ];
 
 const strengths = [
   {
     title: "생성형 AI를 실제 서비스로",
-    body: "Gemini·Claude의 대본 생성부터 ComfyUI 이미지·영상 제작, 사람 검수, 발행, 성과 분석까지 이어지는 콘텐츠 자동화 파이프라인을 만듭니다.",
-    tags: ["Gemini", "Claude", "ComfyUI", "Automation"],
+    body: "Gemini·Claude의 대본 생성부터 ComfyUI 이미지·영상 제작, 사람 검수, 예약 발행, 성과 분석까지 이어지는 콘텐츠 자동화를 만듭니다. LoRA도 직접 학습해 캐릭터 외형을 유지합니다.",
+    tags: ["Gemini", "Claude", "ComfyUI", "LoRA"],
   },
   {
-    title: "임베딩 기반 유사 검색",
-    body: "기출 약 72만 문항을 임베딩하고 pgvector HNSW 인덱스를 적용해 약 10초 걸리던 유사 문제 검색을 개선했습니다.",
-    tags: ["Embedding", "pgvector", "HNSW", "PostgreSQL"],
+    title: "로컬 LLM과 임베딩 검색",
+    body: "로컬 LLM(llama.cpp, Qwen 3.8 27B)으로 AI 튜터·주관식 채점·모의고사를 만들고, pgvector HNSW 인덱스로 유사 문제 검색을 약 10초에서 0.3초 이내로 줄였습니다.",
+    tags: ["llama.cpp", "Qwen", "pgvector", "HNSW"],
   },
   {
     title: "운영까지 고려한 AI 기능",
@@ -40,7 +40,7 @@ const strengths = [
   },
   {
     title: "AI-assisted 개발 하네스",
-    body: "Codex, Claude Code, Skills, AGENTS.md를 활용해 요구사항 분석, 구현, 리팩터링, QA 수정이 반복 가능한 작업 루프가 되도록 정리합니다.",
+    body: "Codex와 Claude Code에 프로젝트 규칙과 완료 기준을 주고 작은 단위로 개발합니다. 반복되는 실수는 규칙과 테스트에 추가합니다.",
     tags: ["Codex", "Claude Code", "Skills", "AGENTS.md"],
   },
   {
@@ -60,13 +60,13 @@ const experience = [
     period: "2026.08 - 2026.12",
     title: "AI Pipeline & Full-stack Developer · 슈퍼몬스터",
     summary:
-      "AI 콘텐츠 자동화 플랫폼 Persona Channels Ops, 기출 학습 서비스 CBT몬, AI 이미지 생성·편집 서비스 포토 몬스터를 개발했습니다.",
+      "CBT몬과 포토 몬스터를 기획부터 주도해 각각 약 4주, 약 6주 만에 App Store에 출시했고, 콘텐츠 자동화 플랫폼 Persona Channels Ops를 2인으로 개발했습니다.",
     bullets: [
-      "Gemini·Claude와 ComfyUI를 연계한 이미지·쇼츠 제작, 사람 검수, 발행 파이프라인 구축",
-      "약 72만 문항 임베딩과 pgvector HNSW 인덱스로 유사 문제 검색 개선",
-      "AI 작업 크레딧 차감·실패 환불, 카카오페이·토스페이·인앱결제 연동과 중복 결제 방지",
+      "Persona Channels Ops: 9개 채널을 연동해 CBT몬 쇼츠 하루 5회와 블로그 하루 3회 자동 발행",
+      "CBT몬: 로컬 LLM으로 AI 튜터·채점·모의고사를 개발하고, 약 72만 문항의 유사 문제 검색을 약 10초에서 0.3초 이내로 단축",
+      "포토 몬스터: 이미지 AI 모델 4종 연결, AI 작업 크레딧 차감·실패 환불, 자동 테스트 1,700여 건과 커밋 전 검사 적용",
     ],
-    tags: ["Gemini", "Claude", "ComfyUI", "pgvector", "NestJS", "Expo"],
+    tags: ["Qwen", "Gemini", "Claude", "ComfyUI", "pgvector", "NestJS", "Expo"],
   },
   {
     period: "2026.12 - 현재",
@@ -76,7 +76,7 @@ const experience = [
     bullets: [
       "AI로 본문 속 장소와 인용문을 추출하고 Google Places로 좌표를 연결하는 도서 등록 기능 구현",
       "지도 핀 클러스터링, 인용문에서 본문 바로 가기, 문장 번역 UI 개발",
-      "AI 요청 횟수 제한, 비공개 도서 접근 차단, 데이터 검증 적용",
+      "AI가 추출한 장소·인용문을 JSON 스키마로 검증하고 AI 요청 횟수를 제한",
     ],
     tags: ["AI Extraction", "Google Maps", "Expo", "Cloudflare Workers"],
   },
@@ -87,10 +87,11 @@ const experience = [
       "실시간 날씨에 맞는 옷차림을 추천하는 서비스의 초기 버전을 구현하고 팀과 함께 개발하고 있습니다.",
     bullets: [
       "체감온도·최저기온과 선호 스타일·좋아요를 반영하는 코디 추천 로직 구현",
-      "AI 코디 생성의 호출 한도와 실패 시 횟수 복구 처리",
+      "ComfyUI로 코디 사진 약 4,700장 생성, 새 사진은 MediaPipe 포즈 인식으로 불량을 걸러 다시 생성",
+      "사용자가 요청하는 AI 코디는 DeepSeek와 FLUX로 만들고, 호출 한도와 실패 시 횟수 복구 처리",
       "GitHub Actions 기반 검증·빌드·Cloudflare 배포 자동화와 앱 OTA 업데이트 도입",
     ],
-    tags: ["AI Generation", "React Native", "Cloudflare", "GitHub Actions"],
+    tags: ["ComfyUI", "FLUX", "MediaPipe", "React Native", "Cloudflare"],
   },
   {
     period: "2026.04 - 2026.05",
@@ -106,15 +107,15 @@ const experience = [
   },
   {
     period: "2026.02 - 2026.05",
-    title: "AI Harness Engineer · MMIS",
+    title: "Frontend Developer · MMIS",
     summary:
-      "멀티 모듈 업무 시스템에서 AI 개발 도구를 작업 규칙, 코드 탐색, 구현, 검증, 리팩터링 루프로 묶는 하네스를 정리했습니다.",
+      "대규모 업무 시스템의 목록·검색·입력·상세 화면을 개발하고, AI 개발·검수 절차를 만들어 누락과 불일치를 수정했습니다.",
     bullets: [
-      "AGENTS.md, CLAUDE.md, Skills 기반 작업 규칙 체계화",
-      "Figma, 요구사항 문서, DB schema 기준 화면/API/DB 정합성 검증",
-      "React/Vite/TypeScript 화면 구조와 TanStack Query/Zustand 흐름 정리",
+      "업무 화면 개발과 공통 컴포넌트 구조 개선",
+      "Figma, 요구사항 문서, API 응답을 화면 단위로 대조하는 AI 개발·검수 절차 구축",
+      "AGENTS.md, CLAUDE.md, Skills 기반 작업 규칙 정리",
     ],
-    tags: ["React", "Vite", "Figma MCP", "Schema QA"],
+    tags: ["React", "Vite", "TanStack Query", "Figma MCP"],
   },
   {
     period: "2025.10 - 2025.12",
@@ -144,7 +145,7 @@ const experience = [
     period: "2024.04 - 2025.05",
     title: "웹개발 대리 · 주식회사 아이콘스",
     summary:
-      "AmazonCar 실무 서비스에서 대규모 화면 구조, REST API 연동, React Query/Zustand 기반 상태 관리, 초기 로딩 UX 개선을 다뤘습니다.",
+      "렌터카 서비스 아마존카(2025.01 - 2025.05)에서 대규모 화면 구조, REST API 연동, React Query/Zustand 기반 상태 관리, 초기 로딩 UX 개선을 다뤘습니다.",
     bullets: [
       "컴포넌트 기반 프론트엔드 아키텍처와 화면 개발",
       "REST API 응답과 화면 상태가 일관되게 이어지는 흐름 점검",
@@ -165,64 +166,40 @@ const experience = [
     tags: ["Next.js", "React", "Game UI", "Zustand"],
   },
   {
-    period: "2022.05 - 2023.06",
-    title: "Realtime Game Frontend · Zudice",
+    period: "2021.05 - 2023.06",
+    title: "웹개발 대리 · 주식회사 모노버스",
     summary:
-      "Next.js 기반 게임 플랫폼에서 재사용 가능한 UI 컴포넌트, 실시간 게임 데이터, WebSocket 상태 반영, 성능 개선을 다뤘습니다.",
+      "게임 플랫폼 zudice의 공통 UI와 실시간 게임 화면, 블록체인 서비스 entropy explorer와 fruttidino를 개발했습니다.",
     bullets: [
-      "컴포넌트 기반 UI 아키텍처와 실시간 애니메이션 로직 구현",
-      "React Query/Zustand 기반 데이터와 세션 상태 관리",
-      "Canvas/CSS 애니메이션, SSR 초기 로딩, Lighthouse 성능 점검",
+      "zudice (2022.05 - 2023.06): WebSocket으로 게임 상태와 결과를 실시간 반영하고, Canvas·CSS 애니메이션과 SSR로 화면 성능 개선",
+      "entropy explorer: MetaMask 지갑과 스마트 컨트랙트 연동, 블록·트랜잭션 조회 화면의 필터·검색·페이징 개발",
+      "fruttidino: Express API 서버, 사용자 인증, 게임 데이터 처리와 Web3.js 토큰 발행·전송 개발",
     ],
-    tags: ["Next.js", "WebSocket", "Game UI", "Performance"],
+    tags: ["Next.js", "WebSocket", "Web3.js", "Express"],
   },
   {
-    period: "2021.05 - 2022.05",
-    title: "Web3 Frontend Developer · Entropy Explorer",
-    summary:
-      "MetaMask 지갑 연동, Web3 Provider 이벤트, 스마트 컨트랙트 호출, 블록체인 데이터 조회 UI를 구현했습니다.",
+    period: "2020.04 - 2021.05",
+    title: "웹개발 대리 · 주식회사 알투온",
+    summary: "Flutter 앱과 React 기반 웹 게임 화면을 개발했습니다.",
     bullets: [
-      "Web3.js 기반 계정 인증과 트랜잭션 처리",
-      "블록, 트랜잭션, 이벤트 로그 테이블의 필터/페이징/검색 구현",
-      "Node.js API 캐싱 흐름과 대용량 조회 UI 연결",
+      "trade now (2021.01 - 2021.03): Flutter로 Android·iOS 앱 화면을 만들고 계정·자산·거래 내역 API 연동",
+      "catchcatch (2020.04 - 2020.06): React 기반 웹 게임 화면과 사용자 이벤트 처리 개발",
     ],
-    tags: ["Web3.js", "MetaMask", "Data Table", "Node.js"],
+    tags: ["Flutter", "Dart", "GetX", "React"],
   },
   {
-    period: "2022.01 - 2022.03",
-    title: "Full-stack Web3 Developer · Fruttidino",
-    summary:
-      "Express 기반 API 서버와 Web3.js/MetaMask 연동을 함께 다루며 게임 데이터 처리, 사용자 인증, 트랜잭션 서명 흐름을 구현했습니다.",
-    bullets: [
-      "Node.js/Express 기반 REST API와 에러 핸들링 구성",
-      "Web3.js 기반 토큰 발행/전송, 스마트 컨트랙트 연동",
-      "프론트엔드 UI와 인증/게임 데이터 처리 흐름 연결",
-    ],
-    tags: ["Express", "REST API", "Web3.js", "MetaMask"],
+    period: "2019.06 - 2019.09",
+    title: "웹개발 · 언라이크",
+    summary: "React 화면과 관리자 페이지 개발, 웹 퍼블리싱을 맡았습니다.",
+    bullets: [],
+    tags: ["React", "HTML/CSS"],
   },
   {
-    period: "2021.01 - 2021.03",
-    title: "Mobile App Developer · Trade Now",
-    summary:
-      "Flutter 기반 Android/iOS 크로스플랫폼 앱에서 계정, 자산, 거래 내역 데이터를 REST API와 연결하는 화면 흐름을 구현했습니다.",
-    bullets: [
-      "MediaQuery, Flexible 기반 모바일/태블릿 해상도 대응",
-      "REST API 연동으로 계정, 자산, 거래 내역 데이터 처리",
-      "API 스펙 정의와 데이터 처리 로직 개선 협업",
-    ],
-    tags: ["Flutter", "Dart", "REST API", "GetX"],
-  },
-  {
-    period: "2019.06 - 2020.06",
-    title: "React / Web UI Developer · CatchCatch & Unlike",
-    summary:
-      "React SPA, 웹 기반 게임 화면, 관리자 페이지, PC/모바일 적응형 웹 퍼블리싱을 통해 초기 서비스 화면 구현 경험을 쌓았습니다.",
-    bullets: [
-      "React 기반 SPA와 사용자 이벤트 처리 화면 구현",
-      "웹 기반 게임 화면 UI와 상태 구조 설계",
-      "관리자 페이지, 반응형 마크업, jQuery 스크립트 유지보수",
-    ],
-    tags: ["React", "HTML/CSS", "jQuery", "Responsive"],
+    period: "2016.05 - 2019.05",
+    title: "퍼블리싱 · 꿈과행복",
+    summary: "반응형 웹 퍼블리싱과 홈페이지 템플릿 제작을 맡았습니다.",
+    bullets: [],
+    tags: ["HTML/CSS", "Responsive"],
   },
 ];
 
@@ -237,7 +214,7 @@ const skillGroups = [
   },
   {
     title: "AI / Media",
-    tags: ["Gemini", "Claude", "ComfyUI", "LTX 2.5", "Wan2.2", "pgvector"],
+    tags: ["Qwen", "llama.cpp", "Gemini", "Claude", "ComfyUI", "LTX 2.5", "Wan2.2", "pgvector"],
   },
   {
     title: "AI Workflow",
@@ -352,8 +329,8 @@ const RestyartPortfolio = () => {
             <h1>신수호</h1>
             <p className="latin-name">Sooho Shin</p>
             <p className="intro">
-              생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자입니다. 웹·앱 화면부터
-              서버, AI 기능의 운영까지 직접 개발합니다.
+              생성형 AI 기능을 웹·앱 서비스로 만들어 출시하는 개발 7년 차(총 경력 10년) AI
+              풀스택 개발자입니다.
             </p>
 
             <nav className="desktop-nav" aria-label="섹션 이동">
@@ -397,20 +374,21 @@ const RestyartPortfolio = () => {
             <SectionTitle>About</SectionTitle>
             <div className="lead-copy">
               <p>
-                저는 생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자입니다. 약 72만 문항을
-                임베딩해 pgvector 기반 유사 문제 검색을 개선했고, Gemini·Claude의 대본 생성부터
-                ComfyUI 이미지·영상 제작, 사람 검수, 발행까지 잇는 콘텐츠 자동화 파이프라인을
-                구축했습니다.
+                생성형 AI 기능을 웹·앱 서비스로 만들어 출시하는 개발 7년 차(총 경력 10년) AI
+                풀스택 개발자입니다. 2026년 하반기에 AI 서비스 2개를 기획부터 주도해 App
+                Store에 출시했고, 화면부터 서버, 결제, 배포까지 직접 개발했습니다.
               </p>
               <p>
-                AI 기능을 붙이는 데서 끝내지 않고 실제 운영까지 고려합니다. 호출 한도와 요청
-                횟수 제한, 실패 시 크레딧·횟수 복구, 결과 검수 절차를 서비스에 함께
-                구현했습니다.
+                CBT몬은 로컬 LLM으로 AI 튜터·채점·모의고사를 만들어 첫 커밋부터 약 4주 만에,
+                포토 몬스터는 이미지 AI 모델 4종을 연결해 약 6주 만에 App Store에 출시했습니다.
+                Persona Channels Ops는 대본, 이미지·영상 제작, 검수, 발행을 하나의 자동화로
+                이었습니다.
               </p>
               <p>
-                개발 과정에도 Codex와 Claude Code를 적극 활용합니다. 프로젝트별 작업
-                규칙(AGENTS.md)과 Skills로 요구사항 분석, 구현, 검증, QA를 반복 가능한 절차로
-                만들고, AI가 만든 코드는 타입체크, 빌드, 브라우저 확인을 거쳐 직접 검토합니다.
+                개발할 때는 Codex와 Claude Code에 프로젝트 규칙과 완료 기준을 주고 작은 단위로
+                맡깁니다. 타입체크, 자동 테스트, 실제 화면 확인을 통과한 코드만 반영하고,
+                반복되는 실수는 규칙과 테스트에 추가합니다. AI가 만든 코드도 최종 검토와 책임은
+                직접 집니다.
               </p>
             </div>
             <figure className="quote-card">
@@ -452,11 +430,13 @@ const RestyartPortfolio = () => {
                   <div>
                     <h3>{item.title}</h3>
                     <p>{item.summary}</p>
-                    <ul className="bullets">
-                      {item.bullets.map(bullet => (
-                        <li key={bullet}>{bullet}</li>
-                      ))}
-                    </ul>
+                    {item.bullets.length > 0 && (
+                      <ul className="bullets">
+                        {item.bullets.map(bullet => (
+                          <li key={bullet}>{bullet}</li>
+                        ))}
+                      </ul>
+                    )}
                     <TagList tags={item.tags} />
                   </div>
                 </li>
@@ -467,30 +447,19 @@ const RestyartPortfolio = () => {
           <section id="projects" className="section">
             <SectionTitle>Selected Projects</SectionTitle>
             <div className="project-grid">
-              {featuredProjects.map(project => {
-                const href = project.externalUrl || `/work/${project.slug}`;
-                const external = Boolean(project.externalUrl);
-
-                return (
-                  <Link
-                    key={project.slug}
-                    href={href}
-                    target={external ? "_blank" : undefined}
-                    rel={external ? "noopener noreferrer" : undefined}
-                    className="project-card"
-                  >
-                    <div>
-                      <h3>
-                        {project.title}
-                        {external ? <ExternalIcon /> : <ArrowIcon />}
-                      </h3>
-                      <p className="company">{project.company}</p>
-                      <p>{project.cardSummary}</p>
-                    </div>
-                    <TagList tags={project.proofPoints} />
-                  </Link>
-                );
-              })}
+              {featuredProjects.map(project => (
+                <Link key={project.slug} href={`/work/${project.slug}`} className="project-card">
+                  <div>
+                    <h3>
+                      {project.title}
+                      <ArrowIcon />
+                    </h3>
+                    <p className="company">{project.company}</p>
+                    <p>{project.cardSummary}</p>
+                  </div>
+                  <TagList tags={project.proofPoints} />
+                </Link>
+              ))}
             </div>
           </section>
 

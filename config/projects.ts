@@ -41,16 +41,12 @@ const yummygameImages = [
 
 const mmisImages = [
   {
-    src: "/images/work/mmis/login-masked.png",
-    alt: "MMIS login screen for Uzbekistan High-Speed Railway Maintenance System",
+    src: "/images/work/mmis/dashboard.png",
+    alt: "MMIS 대시보드 화면: 상태 카드, 달력, 작업 목록",
   },
   {
-    src: "/images/work/mmis/dashboard-masked.png",
-    alt: "MMIS trainset dashboard with maintenance cards, calendar, and work order list",
-  },
-  {
-    src: "/images/work/mmis/material-history-masked.png",
-    alt: "MMIS material receipt and issue history management table",
+    src: "/images/work/mmis/history.png",
+    alt: "MMIS 이력 조회 화면: 검색 조건과 목록 표",
   },
 ] as const;
 
@@ -147,9 +143,11 @@ export const projects: Project[] = [
     problem:
       "여러 채널에 콘텐츠를 꾸준히 발행하려면 대본, 이미지, 영상, 검수, 발행이 끊기지 않아야 하고, AI가 만든 캐릭터와 음성이 장면마다 달라지지 않도록 확인하는 절차도 필요합니다.",
     role: [
-      "AI 페르소나 기반 멀티채널 콘텐츠 운영 플랫폼 설계 및 개발",
+      "AI 파이프라인·풀스택 개발 (2인 개발)",
+      "Threads·Instagram·YouTube·TikTok 등 9개 채널 연동",
       "Gemini·Claude 기반 구조화 콘텐츠 생성 구현",
       "ComfyUI, Krea2, Wan2.2, LTX 2.5를 연계한 이미지·쇼츠 제작 파이프라인 구성",
+      "LoRA를 직접 학습해 캐릭터 외형 유지",
       "사람 검수, 예약/즉시 발행, 성과 분석 흐름 연결",
     ],
     stack: [
@@ -159,7 +157,10 @@ export const projects: Project[] = [
       "Krea2",
       "Wan2.2",
       "LTX 2.5",
+      "LoRA",
       "Next.js",
+      "NestJS",
+      "Prisma",
       "React",
       "TypeScript",
       "Tailwind CSS",
@@ -176,6 +177,7 @@ export const projects: Project[] = [
     ],
     result: [
       "주제·대본 생성에서 성과 분석까지 이어지는 콘텐츠 자동화 파이프라인 구축",
+      "CBT몬 쇼츠 하루 5회와 블로그 하루 3회 자동 발행",
       "AI 생성 결과를 사람이 확인한 뒤 발행하는 운영 흐름 마련",
     ],
     images: personaChannelsOpsImages,
@@ -187,18 +189,22 @@ export const projects: Project[] = [
     company: "슈퍼몬스터",
     period: "2026.10 - 2026.12",
     summary:
-      "자격증·공무원 기출문제를 웹과 iOS·Android 앱에서 푸는 학습 서비스입니다. 기출 약 72만 문항을 임베딩해 유사 문제 검색을 개선했습니다.",
+      "자격증·공무원 기출 학습 서비스를 웹과 앱으로 개발했습니다. 기획과 개발을 주도해 첫 커밋부터 약 4주 만에 App Store에 출시했습니다.",
     cardSummary:
-      "기출 약 72만 문항을 임베딩하고 pgvector HNSW 인덱스를 적용해 유사 문제 검색을 개선했습니다.",
+      "로컬 LLM으로 AI 튜터·채점·모의고사를 만들고, 약 72만 문항의 유사 문제 검색을 약 10초에서 0.3초 이내로 줄였습니다.",
     problem:
-      "약 72만 문항에서 비슷한 문제를 찾는 검색에 약 10초가 걸렸고, 웹과 앱의 결제가 함께 들어오면서 같은 주문이 두 번 처리되지 않도록 막아야 했습니다.",
+      "약 72만 문항에서 비슷한 문제를 찾는 검색에 약 10초, 모의고사 생성에는 1분 넘게 걸렸습니다. 웹과 앱의 결제가 함께 들어오면서 같은 주문이 두 번 처리되지 않도록 막아야 했습니다.",
     role: [
+      "기획·개발 주도, 전체 커밋의 약 93% 담당",
+      "로컬 LLM(llama.cpp, Qwen 3.8 27B)으로 AI 튜터·주관식 채점·모의고사 개발",
       "기출 약 72만 문항 임베딩과 pgvector 기반 유사 문제 검색 구현",
       "카카오페이·인앱결제 연동",
       "Expo 단일 코드베이스로 웹·앱 개발",
       "Next.js 관리자 화면과 Docker 기반 운영 환경 구축",
     ],
     stack: [
+      "llama.cpp",
+      "Qwen 3.8 27B",
       "Embedding",
       "pgvector (HNSW)",
       "NestJS",
@@ -210,16 +216,19 @@ export const projects: Project[] = [
       "Next.js",
       "TypeScript",
     ],
-    proofPoints: ["Embedding Search", "pgvector HNSW", "Payment"],
+    proofPoints: ["Local LLM", "pgvector HNSW", "App Store"],
     verification: [
       "승인 선점과 주문 재조회로 이미 처리된 결제인지 확인",
       "결제 지급을 트랜잭션으로 묶어 중복 처리를 방지",
     ],
     result: [
-      "약 10초 걸리던 유사 문제 검색을 HNSW 인덱스로 개선",
-      "하나의 코드베이스로 웹과 iOS·Android 앱을 함께 개발",
+      "첫 커밋부터 약 4주 만에 App Store 출시",
+      "HNSW 인덱스로 유사 문제 검색을 약 10초에서 0.3초 이내로 단축",
+      "모의고사 문항을 미리 만들고 완성된 문항부터 보여 주어 대기 시간 단축",
     ],
     images: cbtmonImages,
+    externalUrl: "https://sj.s-mon.net",
+    externalLabel: "Visit CBT몬",
   },
   {
     slug: "photo-monster",
@@ -228,18 +237,23 @@ export const projects: Project[] = [
     company: "슈퍼몬스터",
     period: "2026.10 - 2026.12",
     summary:
-      "AI 이미지 생성과 사진·영상 편집을 제공하는 서비스를 개발해 웹, App Store, Google Play에 출시했습니다.",
+      "AI 이미지 생성과 사진·영상 편집을 제공하는 서비스입니다. 기획과 개발을 주도해 약 6주 만에 App Store에 출시했고 Google Play에도 공개했습니다.",
     cardSummary:
-      "ComfyUI 기반 AI 작업에 크레딧 차감과 실패 시 환불 흐름을 적용하고 웹·앱으로 출시했습니다.",
+      "이미지 AI 모델 4종을 연결한 사진 편집 서비스를 약 6주 만에 App Store에 출시했습니다.",
     problem:
       "AI 이미지 생성은 작업이 실패할 수 있어, 크레딧 차감과 환불이 어긋나면 사용자의 사용 내역을 믿을 수 없게 됩니다.",
     role: [
-      "AI 이미지 생성과 사진·영상 편집 기능 개발",
+      "기획·개발 주도, 전체 커밋의 약 95% 담당",
+      "Z-Image Turbo로 이미지 생성, Qwen Image Edit와 SAM 3로 선택·교체·배경 편집, Qwen3-VL로 상품 문구 작성",
       "ComfyUI 기반 AI 작업의 크레딧 차감과 실패 시 환불 흐름 구현",
       "토스페이·카카오페이·신용카드·인앱결제 연동",
       "관리자 결제 조회·환불 기능 구현",
     ],
     stack: [
+      "Z-Image Turbo",
+      "Qwen Image Edit",
+      "SAM 3",
+      "Qwen3-VL",
       "ComfyUI",
       "NestJS",
       "PostgreSQL",
@@ -253,10 +267,12 @@ export const projects: Project[] = [
     proofPoints: ["AI Image", "Credit & Refund", "App Release"],
     verification: [
       "AI 작업 실패 시 크레딧이 환불되도록 처리해 사용 내역의 정합성 확보",
-      "iOS 27에서 앱이 실행 직후 종료되던 문제를 UIScene 전환 플러그인으로 해결",
+      "자동 테스트 1,700여 건과 커밋 전 검사로 검증하지 않은 핵심 코드가 반영되지 않게 함",
     ],
-    result: ["웹·App Store·Google Play 출시", "App Store 심사 통과"],
+    result: ["약 6주 만에 App Store 출시", "Google Play 공개"],
     images: photoMonsterImages,
+    externalUrl: "https://photo.s-mon.net",
+    externalLabel: "Visit 포토 몬스터",
   },
   {
     slug: "dize",
@@ -267,31 +283,39 @@ export const projects: Project[] = [
     summary:
       "실시간 날씨에 맞는 옷차림을 추천하는 서비스입니다. 초기 버전을 구현하고 팀과 함께 개발하고 있습니다.",
     cardSummary:
-      "날씨와 취향을 반영한 코디 추천 로직과, 호출 한도·실패 복구를 갖춘 AI 코디 생성을 구현했습니다.",
+      "체감온도와 취향에 맞춘 코디 추천을 만들고, ComfyUI로 코디 사진 약 4,700장을 생성했습니다.",
     problem:
       "기온만으로는 실제 옷차림을 정하기 어려워 체감온도와 취향을 함께 반영해야 하고, AI 코디 생성은 호출 한도와 실패 상황까지 다뤄야 합니다.",
     role: [
       "서비스 초기 버전 구현 및 팀 협업 개발",
       "체감온도·최저기온과 선호 스타일·좋아요를 반영하는 코디 추천 로직 구현",
-      "AI 코디 생성의 호출 한도와 실패 시 횟수 복구 처리",
+      "ComfyUI로 코디 사진 약 4,700장 생성",
+      "사용자가 요청하는 AI 코디는 DeepSeek와 FLUX로 만들고, 호출 한도와 실패 시 횟수 복구 처리",
       "코디 검수·방문 지표 관리자 화면 개발",
     ],
     stack: [
       "Expo",
       "React Native",
       "TypeScript",
+      "ComfyUI",
+      "FLUX",
+      "DeepSeek",
+      "MediaPipe",
       "Cloudflare Pages Functions",
       "D1",
       "GitHub Actions",
       "EAS",
     ],
-    proofPoints: ["AI Generation", "Recommendation", "CI/CD"],
+    proofPoints: ["ComfyUI", "Recommendation", "CI/CD"],
     verification: [
+      "새 사진은 MediaPipe 포즈 인식으로 불량을 걸러 다시 생성",
       "생성된 코디를 관리자 화면에서 검수",
       "GitHub Actions로 검증·빌드·배포 과정을 자동화",
     ],
     result: ["Cloudflare 배포 자동화", "앱 OTA 업데이트 도입"],
     images: dizeImages,
+    externalUrl: "https://dize-weather.pages.dev",
+    externalLabel: "Visit DIZE",
   },
   {
     slug: "mapbook",
@@ -323,7 +347,7 @@ export const projects: Project[] = [
     ],
     proofPoints: ["AI Extraction", "Google Places", "Map UX"],
     verification: [
-      "AI 요청 횟수를 제한하고 추출한 데이터를 검증",
+      "AI가 추출한 장소·인용문을 JSON 스키마로 검증하고 요청 횟수를 제한",
       "비공개 도서에 대한 접근 차단",
     ],
     result: ["지도와 책 본문을 연결하는 MVP 설계 및 개발"],
@@ -377,20 +401,21 @@ export const projects: Project[] = [
   },
   {
     slug: "mmis-ai-harness",
-    title: "MMIS AI Harness",
+    title: "MMIS",
     type: "AI-Assisted Enterprise Development",
     company: "Freelance",
     period: "2026.02 - 2026.05",
     summary:
-      "Codex와 Claude Code를 개발 하네스로 활용해 요구사항 분석, 코드 탐색, 구현, 검증, 리팩터링, 빌드/테스트 실행까지 이어지는 반복 개발 루프를 정리했습니다.",
+      "대규모 업무 시스템의 목록·검색·입력·상세 화면을 개발했습니다. Codex와 Claude Code로 Figma, 요구사항 문서, API 응답을 화면 단위로 대조하는 개발·검수 절차를 만들었습니다.",
     cardSummary:
-      "AI 작업 규칙과 검증 루프를 세워 멀티 모듈 업무 시스템의 화면, API, DB 정합성을 점검했습니다.",
+      "대규모 업무 시스템의 화면을 개발하고, AI 개발·검수 절차로 누락과 불일치를 수정했습니다.",
     problem:
-      "복수 업무 도메인과 화면, API, DB 스키마가 함께 움직이는 업무 시스템에서는 AI가 생성한 코드를 그대로 수용하면 기능 누락이나 구조 불일치가 발생하기 쉽습니다.",
+      "복수 업무 도메인의 화면과 API가 함께 움직이는 업무 시스템에서는 AI가 생성한 코드를 그대로 수용하면 기능 누락이나 구조 불일치가 발생하기 쉽습니다.",
     role: [
+      "프론트엔드 화면 개발과 공통 컴포넌트 구조 개선",
       "Codex/Claude Code 기반 반복 개발 루프 구축",
       "AGENTS.md, CLAUDE.md, 프로젝트 로컬 Skills 작업 규칙 정리",
-      "Figma, 요구사항 문서, DB schema 기준 화면/기능 정합성 검증",
+      "Figma, 요구사항 문서, API 응답을 화면 단위로 대조해 누락과 불일치 수정",
       "React/Vite/TypeScript 화면 구조와 컴포넌트 패턴 정리",
     ],
     stack: [
@@ -400,21 +425,19 @@ export const projects: Project[] = [
       "SCSS Modules",
       "Zustand",
       "TanStack Query",
-      ".NET 9",
-      "SQL Server",
       "Codex",
       "Claude Code",
       "Figma MCP",
     ],
-    proofPoints: ["AI Harness", "Figma QA", "Schema Verification"],
+    proofPoints: ["AI Harness", "Figma QA", "API Verification"],
     verification: [
-      "요구사항 문서, Figma, schema 기준으로 화면/프로그램/DB 스키마 간 불일치를 확인",
+      "요구사항 문서, Figma, API 응답을 기준으로 화면의 기능 누락과 불일치를 확인",
       "AI가 생성한 코드의 의도와 영향 범위를 빌드/테스트 실행과 코드 탐색으로 재검증",
       "페이지 단위 QA 수정, 재검증, Human QA Guide 생성 흐름을 작업 규칙으로 표준화",
     ],
     result: [
       "AI를 단순 코드 생성 도구가 아니라 개발 하네스로 활용하는 반복 작업 체계를 정리",
-      "화면 구현, API 흐름, DB 영향 검증을 같은 루프 안에서 다루도록 작업 기준을 구체화",
+      "화면 구현과 API 응답 확인을 같은 루프 안에서 다루도록 작업 기준을 구체화",
     ],
     images: mmisImages,
   },
@@ -506,7 +529,7 @@ export const projects: Project[] = [
     title: "AmazonCar",
     type: "Service Frontend",
     company: "Icons",
-    period: "2025.01 - 2025.08",
+    period: "2025.01 - 2025.05",
     summary:
       "대규모 렌트/리스 서비스 구조를 고려해 React, TypeScript, React Query, Zustand 기반 화면과 상태 흐름을 구현했습니다.",
     cardSummary:

@@ -25,15 +25,15 @@ Extracted: 2026-05-28 KST, 슈퍼몬스터·DIZE·Mapbook과 포지셔닝은 202
 
 ## 경력 요약
 
-총 경력: 7년 1개월.
+개발 7년 차, 총 경력 10년 2개월(퍼블리싱 경력 포함).
 
 ### 슈퍼몬스터
 
 기간: 2026.08 - 2026.12. 프리랜서, 풀스택 개발(상주).
 
-- Persona Channels Ops (2026.08 - 2026.12): AI 페르소나 기반 멀티채널 콘텐츠 운영 플랫폼. 주제·대본 생성, 이미지·영상 제작, 사람 검수, 예약/즉시 발행, 성과 분석 파이프라인. Gemini, Claude, ComfyUI, Krea2, Wan2.2, LTX 2.5.
-- CBT몬 (2026.10 - 2026.12): 기출 약 72만 문항 임베딩, pgvector HNSW로 약 10초 걸리던 유사 문제 검색 개선. 카카오페이·인앱결제와 중복 결제 방지. NestJS, Bun, PostgreSQL, Docker, Expo, Next.js.
-- 포토 몬스터 (2026.10 - 2026.12): AI 이미지 생성과 사진·영상 편집, 웹·App Store·Google Play 출시. ComfyUI 작업 크레딧 차감·실패 환불, 토스페이·카카오페이·신용카드·인앱결제. NestJS, PostgreSQL, Expo, Fabric.js.
+- Persona Channels Ops (2026.08 - 2026.12, AI 파이프라인·풀스택 개발, 2인 개발): 대본 생성, 이미지·영상 제작, 사람 검수, 예약 발행, 성과 분석 자동화. 9개 채널 연동, CBT몬 쇼츠 하루 5회·블로그 하루 3회 자동 발행. LoRA 직접 학습. Next.js, NestJS, Prisma, Gemini, Claude, ComfyUI, Krea2, Wan2.2, LTX 2.5.
+- CBT몬 (2026.10 - 2026.12, 기획·개발 주도): 전체 커밋 약 93%, 약 4주 만에 App Store 출시. 로컬 LLM(llama.cpp, Qwen 3.8 27B)으로 AI 튜터·주관식 채점·모의고사. 약 72만 문항 임베딩, pgvector HNSW로 유사 문제 검색 약 10초에서 0.3초 이내로 단축. 카카오페이·인앱결제와 중복 결제 방지. NestJS, Bun, PostgreSQL, Docker, Expo, Next.js. https://sj.s-mon.net
+- 포토 몬스터 (2026.10 - 2026.12, 기획·개발 주도): 전체 커밋 약 95%, 약 6주 만에 App Store 출시, Google Play 공개. Z-Image Turbo, Qwen Image Edit, SAM 3, Qwen3-VL. 크레딧 차감·실패 환불, 토스페이·카카오페이·인앱결제. 자동 테스트 1,700여 건과 커밋 전 검사. https://photo.s-mon.net
 
 ### 프리랜서
 
@@ -41,11 +41,11 @@ Extracted: 2026-05-28 KST, 슈퍼몬스터·DIZE·Mapbook과 포지셔닝은 202
 
 #### DIZE (kombine)
 
-기간: 2026.09 - 현재. 실시간 날씨 기반 옷차림 추천. 코디 추천 로직, AI 코디 생성 호출 한도·실패 시 횟수 복구, 관리자 화면, GitHub Actions·Cloudflare 배포, OTA 업데이트. Expo, React Native, Cloudflare Pages Functions, D1.
+기간: 2026.09 - 현재. 풀스택 개발(팀 협업). 실시간 날씨 기반 옷차림 추천. ComfyUI로 코디 사진 약 4,700장 생성, MediaPipe 포즈 인식으로 불량 선별. 사용자 요청 AI 코디는 DeepSeek와 FLUX, 호출 한도·실패 시 횟수 복구, 관리자 화면, GitHub Actions·Cloudflare 배포, OTA 업데이트. Expo, React Native, Cloudflare Pages Functions, D1.
 
 #### Mapbook
 
-기간: 2026.12 - 현재. 책 속 장소를 지도에서 찾는 독서 서비스 MVP. AI 장소·인용문 추출, Google Places 좌표 연결, 핀 클러스터링, AI 요청 횟수 제한. Expo, React Native Web, Cloudflare Workers, D1, R2.
+기간: 2026.12 - 현재. 책 속 장소를 지도에서 찾는 독서 서비스 MVP. AI 장소·인용문 추출과 JSON 스키마 검증, Google Places 좌표 연결, 핀 클러스터링, AI 요청 횟수 제한. Expo, React Native Web, Cloudflare Workers, D1, R2.
 
 #### Narrow
 
@@ -79,7 +79,7 @@ Extracted: 2026-05-28 KST, 슈퍼몬스터·DIZE·Mapbook과 포지셔닝은 202
 
 #### MMIS
 
-기간: 2026.02 - 2026.05.
+기간: 2026.02 - 2026.05. 공개 문구에서 역할은 "프론트엔드 화면 개발"로 쓴다(본인 확인).
 
 핵심 역할:
 
@@ -164,7 +164,7 @@ Extracted: 2026-05-28 KST, 슈퍼몬스터·DIZE·Mapbook과 포지셔닝은 202
 
 #### AmazonCar
 
-기간: 2025.01 - 2025.08.
+기간: 2025.01 - 2025.05.
 
 핵심 역할:
 
@@ -248,6 +248,8 @@ URL: `https://www.amazoncar.co.kr/`
 
 #### Entropy Explorer
 
+기간: 2022.01 - 2022.04(Fruttidino와 묶어서 표기).
+
 직무: Frontend Developer.
 
 핵심 역할:
@@ -327,7 +329,7 @@ URL: `https://www.amazoncar.co.kr/`
 
 #### CatchCatch
 
-기간: 2020.03 - 2020.06.
+기간: 2020.04 - 2020.06.
 
 핵심 역할:
 
@@ -345,16 +347,14 @@ URL: `https://www.amazoncar.co.kr/`
 기간: 2019.06 - 2019.09.
 직무: 웹개발.
 
-프로젝트:
+공개 문구는 한 줄만 쓴다: React 화면과 관리자 페이지 개발, 웹 퍼블리싱.
 
-- 에너집 웹사이트: 초기 기획 참여, UI 구조 설계, React 프론트엔드 개발, 관리자 페이지 구현.
-- 셀렉온 홈페이지: PC/모바일 적응형 웹 퍼블리싱, UI 마크업, 스크립트 구현.
-- 화물선생 웹사이트: 사이트 구성 기획 및 설계, 관리자 페이지, 퍼블리싱.
-- 멀티파워텍 관리자 페이지: UI 설계, 유지보수, 기능 개발, 퍼블리싱.
+### 꿈과행복
 
-기술 스택:
+기간: 2016.05 - 2019.05.
+직무: 퍼블리싱.
 
-- React, HTML, CSS, jQuery, JavaScript.
+공개 문구는 한 줄만 쓴다: 반응형 웹 퍼블리싱과 홈페이지 템플릿 제작. 두 회사는 총 경력에 포함되므로 지우지 않는다.
 
 ## 학력
 
