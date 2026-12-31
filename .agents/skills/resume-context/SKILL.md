@@ -15,9 +15,9 @@ description: 포트폴리오, Work/About/Home 문구, 프로젝트 순서, 자�
 ## 콘텐츠 수정 절차
 
 1. `references/resume.md`에서 관련 경력과 프로젝트를 확인한다.
-2. 수정 대상이 Work 리스트라면 이력서에 등장하는 프로젝트만 우선 적용한다: `Narrow/Pinpoint`, `MMIS/AI Harness` 계열, `RedClick`, `Location`, `AmazonCar`, `Yummy Game`, 이후 `Zudice`, `Entropy Explorer`, `Fruttidino` 같은 과거 Web3/Game 프로젝트.
+2. 수정 대상이 Work 리스트라면 이력서에 등장하는 프로젝트만 우선 적용한다: `Persona Channels Ops`, `CBT몬`, `포토 몬스터`, `DIZE`, `Mapbook`, `Narrow/Pinpoint`, `MMIS/AI Harness` 계열, `RedClick`, `Location`, `AmazonCar`, `Yummy Game`, 이후 `Zudice`, `Entropy Explorer`, `Fruttidino` 같은 과거 Web3/Game 프로젝트.
 3. 수정 대상이 About/Home 문구라면 다음 축을 우선한다.
-   - 사용자 경험을 구현하는 프론트엔드 개발
+   - 생성형 AI를 실제 서비스로 만드는 풀스택 개발
    - TypeScript, React, Next.js 기반 화면/상태/API 흐름
    - React Query/TanStack Query, Zustand 기반 데이터/상태 관리
    - Codex, Claude Code, Skills, AGENTS.md를 활용한 AI-assisted development

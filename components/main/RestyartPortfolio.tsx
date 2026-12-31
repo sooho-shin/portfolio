@@ -16,22 +16,27 @@ const sections = [
 ] as const;
 
 const metrics = [
-  { value: "6년+", label: "서비스 프론트엔드 경험" },
-  { value: "7개+", label: "이력 기반 대표 프로젝트" },
-  { value: "AI", label: "작업 규칙과 검증 루프" },
-  { value: "Type", label: "타입·API·상태 검증" },
+  { value: "7년+", label: "웹·앱 서비스 개발 경험" },
+  { value: `${projects.length}개`, label: "이력 기반 대표 프로젝트" },
+  { value: "72만", label: "임베딩한 기출 문항" },
+  { value: "AI", label: "서비스 기능과 개발 검증 루프" },
 ];
 
 const strengths = [
   {
-    title: "서비스 흐름을 구현하는 프론트엔드",
-    body: "화면 구현에서 끝내지 않고 사용자 흐름, 서버 응답, 예외 상태, 유지보수 가능한 컴포넌트 구조까지 함께 설계합니다.",
-    tags: ["React", "Next.js", "TypeScript", "UX Flow"],
+    title: "생성형 AI를 실제 서비스로",
+    body: "Gemini·Claude의 대본 생성부터 ComfyUI 이미지·영상 제작, 사람 검수, 발행, 성과 분석까지 이어지는 콘텐츠 자동화 파이프라인을 만듭니다.",
+    tags: ["Gemini", "Claude", "ComfyUI", "Automation"],
   },
   {
-    title: "서버 상태와 클라이언트 상태 분리",
-    body: "React Query/TanStack Query와 Zustand를 기준으로 서버 데이터, 사용자 입력, UI 진행 상태를 분리해 복잡도를 낮춥니다.",
-    tags: ["React Query", "Zustand", "State Modeling", "API"],
+    title: "임베딩 기반 유사 검색",
+    body: "기출 약 72만 문항을 임베딩하고 pgvector HNSW 인덱스를 적용해 약 10초 걸리던 유사 문제 검색을 개선했습니다.",
+    tags: ["Embedding", "pgvector", "HNSW", "PostgreSQL"],
+  },
+  {
+    title: "운영까지 고려한 AI 기능",
+    body: "호출 한도와 요청 횟수 제한, 실패 시 크레딧·횟수 복구, 결과 검수 절차를 AI 기능과 함께 구현합니다.",
+    tags: ["Rate Limit", "Credit", "Refund", "Review"],
   },
   {
     title: "AI-assisted 개발 하네스",
@@ -39,23 +44,54 @@ const strengths = [
     tags: ["Codex", "Claude Code", "Skills", "AGENTS.md"],
   },
   {
+    title: "웹·앱·서버를 잇는 풀스택 구현",
+    body: "TypeScript를 중심으로 웹과 iOS·Android 앱 화면부터 서버, 결제, 관리자 화면, 운영 환경까지 직접 개발합니다.",
+    tags: ["React Native", "Next.js", "NestJS", "Docker"],
+  },
+  {
     title: "문서·디자인·API 기준 검증",
     body: "Figma, API 문서, DB schema, 요구사항 문서를 기준으로 화면과 데이터 흐름의 불일치를 찾고 회귀를 줄입니다.",
     tags: ["Figma MCP", "Schema", "QA", "Verification"],
   },
-  {
-    title: "AI 추천과 실제 데이터 연결",
-    body: "AI 추천 결과를 실제 장소, 지도, 후보 데이터와 연결해 사용자가 바로 행동할 수 있는 서비스 흐름으로 다듬습니다.",
-    tags: ["Gemini API", "Maps", "Places", "Recommendation"],
-  },
-  {
-    title: "게임·실시간 UI 상태",
-    body: "사용자 액션, 게임 루프, WebSocket/서버 응답이 섞이는 화면에서 상태 기준을 명확히 나누고 안정적인 반응을 만듭니다.",
-    tags: ["Realtime UI", "WebSocket", "Game UI", "Interaction"],
-  },
 ];
 
 const experience = [
+  {
+    period: "2026.08 - 2026.12",
+    title: "AI Pipeline & Full-stack Developer · 슈퍼몬스터",
+    summary:
+      "AI 콘텐츠 자동화 플랫폼 Persona Channels Ops, 기출 학습 서비스 CBT몬, AI 이미지 생성·편집 서비스 포토 몬스터를 개발했습니다.",
+    bullets: [
+      "Gemini·Claude와 ComfyUI를 연계한 이미지·쇼츠 제작, 사람 검수, 발행 파이프라인 구축",
+      "약 72만 문항 임베딩과 pgvector HNSW 인덱스로 유사 문제 검색 개선",
+      "AI 작업 크레딧 차감·실패 환불, 카카오페이·토스페이·인앱결제 연동과 중복 결제 방지",
+    ],
+    tags: ["Gemini", "Claude", "ComfyUI", "pgvector", "NestJS", "Expo"],
+  },
+  {
+    period: "2026.12 - 현재",
+    title: "Full-stack Developer · Mapbook",
+    summary:
+      "책에 나오는 실제 장소를 지도에서 찾아보는 독서 서비스의 MVP를 설계하고 개발하고 있습니다.",
+    bullets: [
+      "AI로 본문 속 장소와 인용문을 추출하고 Google Places로 좌표를 연결하는 도서 등록 기능 구현",
+      "지도 핀 클러스터링, 인용문에서 본문 바로 가기, 문장 번역 UI 개발",
+      "AI 요청 횟수 제한, 비공개 도서 접근 차단, 데이터 검증 적용",
+    ],
+    tags: ["AI Extraction", "Google Maps", "Expo", "Cloudflare Workers"],
+  },
+  {
+    period: "2026.09 - 현재",
+    title: "Full-stack Developer · DIZE",
+    summary:
+      "실시간 날씨에 맞는 옷차림을 추천하는 서비스의 초기 버전을 구현하고 팀과 함께 개발하고 있습니다.",
+    bullets: [
+      "체감온도·최저기온과 선호 스타일·좋아요를 반영하는 코디 추천 로직 구현",
+      "AI 코디 생성의 호출 한도와 실패 시 횟수 복구 처리",
+      "GitHub Actions 기반 검증·빌드·Cloudflare 배포 자동화와 앱 OTA 업데이트 도입",
+    ],
+    tags: ["AI Generation", "React Native", "Cloudflare", "GitHub Actions"],
+  },
   {
     period: "2026.04 - 2026.05",
     title: "AI Puzzle Product Developer · Narrow",
@@ -193,11 +229,15 @@ const experience = [
 const skillGroups = [
   {
     title: "Frontend",
-    tags: ["TypeScript", "React", "Next.js", "JavaScript", "HTML", "CSS"],
+    tags: ["TypeScript", "React", "Next.js", "React Native", "Expo", "Flutter"],
   },
   {
     title: "State & Data",
     tags: ["React Query", "TanStack Query", "Zustand", "REST API", "WebSocket"],
+  },
+  {
+    title: "AI / Media",
+    tags: ["Gemini", "Claude", "ComfyUI", "LTX 2.5", "Wan2.2", "pgvector"],
   },
   {
     title: "AI Workflow",
@@ -205,11 +245,7 @@ const skillGroups = [
   },
   {
     title: "Backend / Infra",
-    tags: ["Node.js", "Express", "Supabase", "PostgreSQL", "Vercel"],
-  },
-  {
-    title: "Delivery Check",
-    tags: ["Type Check", "Lint", "Build", "UI Review", "API Check", "QA Fix"],
+    tags: ["Node.js", "NestJS", "PostgreSQL", "Supabase", "Cloudflare", "Docker"],
   },
   {
     title: "Certifications",
@@ -229,7 +265,7 @@ function scrollToSection(id: string) {
 const RestyartPortfolio = () => {
   const [activeSection, setActiveSection] = useState<(typeof sections)[number]["id"]>("about");
   const [menuOpen, setMenuOpen] = useState(false);
-  const featuredProjects = useMemo(() => projects.slice(0, 6), []);
+  const featuredProjects = useMemo(() => projects.slice(0, 8), []);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -316,8 +352,8 @@ const RestyartPortfolio = () => {
             <h1>신수호</h1>
             <p className="latin-name">Sooho Shin</p>
             <p className="intro">
-              사용자 흐름, API 연동, 상태 구조, AI 개발 도구의 검증 루프까지 함께
-              설계하는 서비스 프론트엔드 개발자입니다.
+              생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자입니다. 웹·앱 화면부터
+              서버, AI 기능의 운영까지 직접 개발합니다.
             </p>
 
             <nav className="desktop-nav" aria-label="섹션 이동">
@@ -361,20 +397,20 @@ const RestyartPortfolio = () => {
             <SectionTitle>About</SectionTitle>
             <div className="lead-copy">
               <p>
-                저는 TypeScript, React, Next.js 기반으로 실제 서비스 화면과 데이터 흐름을
-                구현하는 프론트엔드 개발자입니다. 화면만 만드는 대신 사용자가 어떤 상태를
-                거쳐 목적지에 도달하는지, API 예외와 서버 상태가 UI에 어떻게 반영되는지 함께
-                살핍니다.
+                저는 생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자입니다. 약 72만 문항을
+                임베딩해 pgvector 기반 유사 문제 검색을 개선했고, Gemini·Claude의 대본 생성부터
+                ComfyUI 이미지·영상 제작, 사람 검수, 발행까지 잇는 콘텐츠 자동화 파이프라인을
+                구축했습니다.
               </p>
               <p>
-                최근에는 Codex, Claude Code, Skills, AGENTS.md를 활용해 AI 산출물을 그대로
-                수용하지 않고 요구사항, 타입, API, 화면 기준으로 재검증하는 작업 루프를
-                만들고 있습니다.
+                AI 기능을 붙이는 데서 끝내지 않고 실제 운영까지 고려합니다. 호출 한도와 요청
+                횟수 제한, 실패 시 크레딧·횟수 복구, 결과 검수 절차를 서비스에 함께
+                구현했습니다.
               </p>
               <p>
-                Figma, API 문서, DB schema, 요구사항 문서를 기준으로 화면과 데이터 흐름의
-                불일치를 찾고, 반복 QA를 통해 제품에 들어갈 수 있는 수준까지 다듬는 일을
-                중요하게 봅니다.
+                개발 과정에도 Codex와 Claude Code를 적극 활용합니다. 프로젝트별 작업
+                규칙(AGENTS.md)과 Skills로 요구사항 분석, 구현, 검증, QA를 반복 가능한 절차로
+                만들고, AI가 만든 코드는 타입체크, 빌드, 브라우저 확인을 거쳐 직접 검토합니다.
               </p>
             </div>
             <figure className="quote-card">
@@ -473,8 +509,8 @@ const RestyartPortfolio = () => {
           <section id="contact" className="section contact-section">
             <SectionTitle>Contact</SectionTitle>
             <p>
-              서비스 화면 구현, API·상태 구조 정리, AI-assisted workflow 검증이 필요한
-              프로젝트라면 편하게 연락 주세요. 아래 버튼은 작성하신 메일 앱으로 바로
+              생성형 AI 기능 개발, 웹·앱·서버 구현, AI 개발 워크플로우 정리가 필요한
+              프로젝트라면 편하게 연락 주세요. 아래 버튼을 누르면 메일 앱으로 바로
               연결됩니다.
             </p>
             <a className="primary-button" href={`mailto:${siteProfile.email}`}>

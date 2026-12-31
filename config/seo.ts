@@ -1,6 +1,7 @@
 export const canonicalBaseUrl = "https://portfolio-beta-navy-98.vercel.app";
 
 export const candidateKeywords = [
+  "AI 풀스택 개발자 포트폴리오",
   "AI 개발자 포트폴리오",
   "프론트엔드 개발자 포트폴리오",
   "풀스택 개발자 포트폴리오",

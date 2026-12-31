@@ -5,13 +5,18 @@ export const siteProfile = {
   koreanName: "신수호",
   displayName: "Sooho",
   email: "soojoon92@gmail.com",
-  role: "AI-assisted service frontend developer",
-  headline: "서비스 흐름, API 연동, 상태 구조, 검증 가능한 동작을 함께 설계하는 개발자",
+  role: "AI full-stack developer",
+  headline: "생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자",
   description:
-    "React, Next.js, TypeScript 기반의 서비스 UI를 만들고, API 연동과 상태 관리, 자동화된 검증 흐름까지 제품 맥락에 맞게 정리합니다.",
+    "임베딩 검색, AI 이미지·영상 제작 파이프라인, AI 기능 운영까지 TypeScript 기반으로 웹·앱과 서버를 함께 개발합니다.",
   siteUrl: canonicalBaseUrl,
   capabilities: [
-    "Service Frontend",
+    "Generative AI Service",
+    "LLM Content Pipeline",
+    "Embedding Search / pgvector",
+    "ComfyUI",
+    "NestJS / PostgreSQL",
+    "React Native / Expo",
     "React / Next.js",
     "TypeScript",
     "API Integration",
@@ -34,7 +39,7 @@ export const siteProfile = {
 };
 
 export const siteMetadata = {
-  title: "신수호 | AI 개발자 포트폴리오",
+  title: "신수호 | AI 풀스택 개발자 포트폴리오",
   description:
-    "React, Next.js, TypeScript 기반 서비스 프론트엔드와 API 연동, 상태 구조, AI 추천 흐름, 자동화 검증 경험을 정리한 개발자 포트폴리오입니다.",
+    "생성형 AI 콘텐츠 자동화, 임베딩 유사 검색, AI 이미지 서비스와 웹·앱·서버 개발 경험을 정리한 AI 풀스택 개발자 포트폴리오입니다.",
 };

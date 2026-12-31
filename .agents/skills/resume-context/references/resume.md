@@ -1,15 +1,16 @@
 # 신수호 이력서 기준 문서
 
 Source: `.agents/skills/resume-context/references/source-resume.pdf`
-Extracted: 2026-05-28 KST
+Extracted: 2026-05-28 KST, 슈퍼몬스터·DIZE·Mapbook과 포지셔닝은 2026-12-31 이력서(AI 풀스택) 기준으로 갱신
 
 이 문서는 포트폴리오 수정 시 참고할 이력 기반 맥락이다. 공개 페이지에는 민감 정보나 비공개 세부사항을 그대로 노출하지 말고, 역할과 검증 가능한 기술 경험 중심으로 재작성한다.
 
 ## 핵심 포지셔닝
 
-- 사용자 경험을 기술로 구현하는 프론트엔드 개발자.
+- 생성형 AI를 실제 서비스로 만드는 AI 풀스택 개발자.
+- 임베딩 유사 검색, LLM·ComfyUI 콘텐츠 파이프라인, AI 기능의 호출 한도·실패 복구·검수까지 다룬다.
 - 화면 구현에 그치지 않고 사용자 흐름, 성능, 유지보수성, API 예외 상황을 함께 고려한다.
-- 주요 스택은 TypeScript, React, Next.js.
+- 주요 스택은 TypeScript, React, Next.js, React Native, NestJS, PostgreSQL, Docker.
 - 컴포넌트 구조 설계, 상태 관리, 비동기 데이터 처리, React Query/TanStack Query 기반 서버 상태 관리, Zustand 기반 클라이언트 상태 관리 경험이 있다.
 - Codex, Claude Code 같은 AI 개발 도구를 요구사항 분석, 코드 구조 설계, 반복 구현, 리팩터링, 검증 과정에 활용한다.
 - Skills, AGENTS.md, CLAUDE.md 같은 프로젝트 규칙 문서를 활용해 AI가 일관된 기준으로 작업하고 검증하도록 만든 경험이 있다.
@@ -18,17 +19,33 @@ Extracted: 2026-05-28 KST
 ## 공개 포트폴리오 작성 기준
 
 - 연락 정보는 이메일과 GitHub 중심으로 사용한다. 전화번호는 공개 페이지에 노출하지 않는다.
-- "AI 개발자"보다 "AI-assisted frontend/service developer", "AI workflow verification", "AI harness engineering" 계열 표현이 이력서와 더 일치한다.
+- 소개는 이력서와 같은 "AI 풀스택 개발자"로 통일한다.
 - Work 페이지는 단순 썸네일 갤러리보다 `문제`, `역할`, `검증`, `결과`, `기술 스택`을 빠르게 비교할 수 있는 구조가 적합하다.
 - 최신 이력에서는 AI 도구 활용과 검증 루프가 강점이므로, Work 정렬은 최근 프로젝트와 AI/검증/서비스 흐름 증거를 우선한다.
 
 ## 경력 요약
 
-총 경력: 약 6년 6개월.
+총 경력: 7년 1개월.
+
+### 슈퍼몬스터
+
+기간: 2026.08 - 2026.12. 프리랜서, 풀스택 개발(상주).
+
+- Persona Channels Ops (2026.08 - 2026.12): AI 페르소나 기반 멀티채널 콘텐츠 운영 플랫폼. 주제·대본 생성, 이미지·영상 제작, 사람 검수, 예약/즉시 발행, 성과 분석 파이프라인. Gemini, Claude, ComfyUI, Krea2, Wan2.2, LTX 2.5.
+- CBT몬 (2026.10 - 2026.12): 기출 약 72만 문항 임베딩, pgvector HNSW로 약 10초 걸리던 유사 문제 검색 개선. 카카오페이·인앱결제와 중복 결제 방지. NestJS, Bun, PostgreSQL, Docker, Expo, Next.js.
+- 포토 몬스터 (2026.10 - 2026.12): AI 이미지 생성과 사진·영상 편집, 웹·App Store·Google Play 출시. ComfyUI 작업 크레딧 차감·실패 환불, 토스페이·카카오페이·신용카드·인앱결제. NestJS, PostgreSQL, Expo, Fabric.js.
 
 ### 프리랜서
 
 기간: 2025.05 - 재직중.
+
+#### DIZE (kombine)
+
+기간: 2026.09 - 현재. 실시간 날씨 기반 옷차림 추천. 코디 추천 로직, AI 코디 생성 호출 한도·실패 시 횟수 복구, 관리자 화면, GitHub Actions·Cloudflare 배포, OTA 업데이트. Expo, React Native, Cloudflare Pages Functions, D1.
+
+#### Mapbook
+
+기간: 2026.12 - 현재. 책 속 장소를 지도에서 찾는 독서 서비스 MVP. AI 장소·인용문 추출, Google Places 좌표 연결, 핀 클러스터링, AI 요청 횟수 제한. Expo, React Native Web, Cloudflare Workers, D1, R2.
 
 #### Narrow
 
@@ -384,6 +401,7 @@ URL: `https://www.amazoncar.co.kr/`
 
 ## Work 페이지 추천 우선순위
 
+0. Persona Channels Ops, CBT몬, 포토 몬스터, DIZE, Mapbook: 생성형 AI를 서비스에 적용한 최신 프로젝트를 이 순서로 맨 위에 둔다.
 1. Narrow/Pinpoint: 공개 가능한 한국어 퍼즐 제품, Next.js/Supabase, AI-assisted 개발 루프, 퍼즐 운영/검증 자동화.
 2. MMIS 또는 AI Harness Engineering 계열 사례가 공개 가능하면 상단에 둔다. 단, 비공개 내부 정보는 일반화한다.
 3. RedClick: Next.js/Express/Chrome Extension, 캠페인/어드민 시스템, AI 코드 검증, 상태 관리 최적화.

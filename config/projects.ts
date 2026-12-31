@@ -111,6 +111,196 @@ const narrowImages = [
 
 export const projects: Project[] = [
   {
+    slug: "persona-channels-ops",
+    title: "Persona Channels Ops",
+    type: "AI Content Automation",
+    company: "슈퍼몬스터",
+    period: "2026.08 - 2026.12",
+    summary:
+      "자사 서비스 유입을 위한 AI 페르소나 기반 멀티채널 콘텐츠 운영 플랫폼입니다. 주제·대본 생성부터 이미지·영상 제작, 사람 검수, 발행, 성과 분석까지 하나의 파이프라인으로 연결했습니다.",
+    cardSummary:
+      "대본 생성, 이미지·영상 제작, 사람 검수, 예약 발행, 성과 분석을 잇는 AI 콘텐츠 자동화 파이프라인을 구축했습니다.",
+    problem:
+      "여러 채널에 콘텐츠를 꾸준히 발행하려면 대본, 이미지, 영상, 검수, 발행이 끊기지 않아야 하고, AI가 만든 캐릭터와 음성이 장면마다 달라지지 않도록 확인하는 절차도 필요합니다.",
+    role: [
+      "AI 페르소나 기반 멀티채널 콘텐츠 운영 플랫폼 설계 및 개발",
+      "Gemini·Claude 기반 구조화 콘텐츠 생성 구현",
+      "ComfyUI, Krea2, Wan2.2, LTX 2.5를 연계한 이미지·쇼츠 제작 파이프라인 구성",
+      "사람 검수, 예약/즉시 발행, 성과 분석 흐름 연결",
+    ],
+    stack: [
+      "Gemini",
+      "Claude",
+      "ComfyUI",
+      "Krea2",
+      "Wan2.2",
+      "LTX 2.5",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zustand",
+      "SWR",
+      "Codex",
+      "Claude Code",
+    ],
+    proofPoints: ["LLM Pipeline", "ComfyUI", "Human Review"],
+    verification: [
+      "LTX 2.5 A2Vid 기반 캐릭터·음성 일관성, 무줌 구도, 립싱크 검수 절차 설계",
+      "훅별 승인과 장면 연속성 검수를 거쳐 발행하도록 구성",
+      "AGENTS.md와 프로젝트 Skills로 요구사항 분석, 구현, 검증, 운영 문서 동기화 절차를 표준화",
+    ],
+    result: [
+      "주제·대본 생성에서 성과 분석까지 이어지는 콘텐츠 자동화 파이프라인 구축",
+      "AI 생성 결과를 사람이 확인한 뒤 발행하는 운영 흐름 마련",
+    ],
+  },
+  {
+    slug: "cbtmon",
+    title: "CBT몬",
+    type: "AI Search & Learning Service",
+    company: "슈퍼몬스터",
+    period: "2026.10 - 2026.12",
+    summary:
+      "자격증·공무원 기출문제를 웹과 iOS·Android 앱에서 푸는 학습 서비스입니다. 기출 약 72만 문항을 임베딩해 유사 문제 검색을 개선했습니다.",
+    cardSummary:
+      "기출 약 72만 문항을 임베딩하고 pgvector HNSW 인덱스를 적용해 유사 문제 검색을 개선했습니다.",
+    problem:
+      "약 72만 문항에서 비슷한 문제를 찾는 검색에 약 10초가 걸렸고, 웹과 앱의 결제가 함께 들어오면서 같은 주문이 두 번 처리되지 않도록 막아야 했습니다.",
+    role: [
+      "기출 약 72만 문항 임베딩과 pgvector 기반 유사 문제 검색 구현",
+      "카카오페이·인앱결제 연동",
+      "Expo 단일 코드베이스로 웹·앱 개발",
+      "Next.js 관리자 화면과 Docker 기반 운영 환경 구축",
+    ],
+    stack: [
+      "Embedding",
+      "pgvector (HNSW)",
+      "NestJS",
+      "Bun",
+      "PostgreSQL",
+      "Docker",
+      "Expo",
+      "React Native",
+      "Next.js",
+      "TypeScript",
+    ],
+    proofPoints: ["Embedding Search", "pgvector HNSW", "Payment"],
+    verification: [
+      "승인 선점과 주문 재조회로 이미 처리된 결제인지 확인",
+      "결제 지급을 트랜잭션으로 묶어 중복 처리를 방지",
+    ],
+    result: [
+      "약 10초 걸리던 유사 문제 검색을 HNSW 인덱스로 개선",
+      "하나의 코드베이스로 웹과 iOS·Android 앱을 함께 개발",
+    ],
+  },
+  {
+    slug: "photo-monster",
+    title: "포토 몬스터",
+    type: "AI Image & Editing Service",
+    company: "슈퍼몬스터",
+    period: "2026.10 - 2026.12",
+    summary:
+      "AI 이미지 생성과 사진·영상 편집을 제공하는 서비스를 개발해 웹, App Store, Google Play에 출시했습니다.",
+    cardSummary:
+      "ComfyUI 기반 AI 작업에 크레딧 차감과 실패 시 환불 흐름을 적용하고 웹·앱으로 출시했습니다.",
+    problem:
+      "AI 이미지 생성은 작업이 실패할 수 있어, 크레딧 차감과 환불이 어긋나면 사용자의 사용 내역을 믿을 수 없게 됩니다.",
+    role: [
+      "AI 이미지 생성과 사진·영상 편집 기능 개발",
+      "ComfyUI 기반 AI 작업의 크레딧 차감과 실패 시 환불 흐름 구현",
+      "토스페이·카카오페이·신용카드·인앱결제 연동",
+      "관리자 결제 조회·환불 기능 구현",
+    ],
+    stack: [
+      "ComfyUI",
+      "NestJS",
+      "PostgreSQL",
+      "Docker",
+      "Expo",
+      "React Native",
+      "React",
+      "Fabric.js",
+      "TypeScript",
+    ],
+    proofPoints: ["AI Image", "Credit & Refund", "App Release"],
+    verification: [
+      "AI 작업 실패 시 크레딧이 환불되도록 처리해 사용 내역의 정합성 확보",
+      "iOS 27에서 앱이 실행 직후 종료되던 문제를 UIScene 전환 플러그인으로 해결",
+    ],
+    result: ["웹·App Store·Google Play 출시", "App Store 심사 통과"],
+  },
+  {
+    slug: "dize",
+    title: "DIZE",
+    type: "AI Outfit Recommendation",
+    company: "Freelance",
+    period: "2026.09 - 현재",
+    summary:
+      "실시간 날씨에 맞는 옷차림을 추천하는 서비스입니다. 초기 버전을 구현하고 팀과 함께 개발하고 있습니다.",
+    cardSummary:
+      "날씨와 취향을 반영한 코디 추천 로직과, 호출 한도·실패 복구를 갖춘 AI 코디 생성을 구현했습니다.",
+    problem:
+      "기온만으로는 실제 옷차림을 정하기 어려워 체감온도와 취향을 함께 반영해야 하고, AI 코디 생성은 호출 한도와 실패 상황까지 다뤄야 합니다.",
+    role: [
+      "서비스 초기 버전 구현 및 팀 협업 개발",
+      "체감온도·최저기온과 선호 스타일·좋아요를 반영하는 코디 추천 로직 구현",
+      "AI 코디 생성의 호출 한도와 실패 시 횟수 복구 처리",
+      "코디 검수·방문 지표 관리자 화면 개발",
+    ],
+    stack: [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "Cloudflare Pages Functions",
+      "D1",
+      "GitHub Actions",
+      "EAS",
+    ],
+    proofPoints: ["AI Generation", "Recommendation", "CI/CD"],
+    verification: [
+      "생성된 코디를 관리자 화면에서 검수",
+      "GitHub Actions로 검증·빌드·배포 과정을 자동화",
+    ],
+    result: ["Cloudflare 배포 자동화", "앱 OTA 업데이트 도입"],
+  },
+  {
+    slug: "mapbook",
+    title: "Mapbook",
+    type: "AI Reading & Map Service",
+    company: "Freelance",
+    period: "2026.12 - 현재",
+    summary:
+      "책에 나오는 실제 장소를 지도에서 찾아보는 독서 서비스의 MVP를 설계하고 개발하고 있습니다.",
+    cardSummary:
+      "AI로 본문 속 장소와 인용문을 추출하고 Google Places 좌표와 연결해 지도와 책을 이어 줍니다.",
+    problem:
+      "책 본문에서 장소와 인용문을 찾아 실제 좌표에 연결하고, 지도와 본문을 자연스럽게 오갈 수 있어야 했습니다.",
+    role: [
+      "AI로 본문 속 장소와 인용문을 추출하는 도서 등록 기능 구현",
+      "Google Places로 추출한 장소에 좌표 연결",
+      "지도 핀 클러스터링, 인용문에서 본문 바로 가기, 문장 번역 UI 개발",
+      "관리자 콘텐츠 편집 기능 구현",
+    ],
+    stack: [
+      "Expo",
+      "React Native Web",
+      "TypeScript",
+      "Google Maps API",
+      "Google Places",
+      "Cloudflare Workers",
+      "D1",
+      "R2",
+    ],
+    proofPoints: ["AI Extraction", "Google Places", "Map UX"],
+    verification: [
+      "AI 요청 횟수를 제한하고 추출한 데이터를 검증",
+      "비공개 도서에 대한 접근 차단",
+    ],
+    result: ["지도와 책 본문을 연결하는 MVP 설계 및 개발"],
+  },
+  {
     slug: "narrow",
     title: "Narrow",
     type: "AI Puzzle Product",

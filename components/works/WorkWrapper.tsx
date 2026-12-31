@@ -16,11 +16,10 @@ const WorkWrapper = () => {
             ← HOME
           </Link>
           <p className="eyebrow">SELECTED WORK</p>
-          <h1>서비스 흐름과 검증 루프를 함께 정리한 프로젝트 기록입니다.</h1>
+          <h1>생성형 AI를 실제 서비스로 만든 프로젝트 기록입니다.</h1>
           <p className="intro">
-            React, TypeScript, Next.js 기반 화면 구현부터 API 연동, 상태 관리,
-            AI-assisted workflow, 실시간 UI까지 실제 제품 흐름 안에서 맡았던 작업을
-            모았습니다.
+            AI 콘텐츠 자동화와 임베딩 검색부터 웹·앱 화면, 서버, 결제, AI-assisted
+            workflow, 실시간 UI까지 실제 제품 안에서 맡았던 작업을 모았습니다.
           </p>
         </header>
 
@@ -30,12 +29,12 @@ const WorkWrapper = () => {
             <span>Project cases</span>
           </div>
           <div>
-            <strong>6Y+</strong>
-            <span>Frontend career</span>
+            <strong>7Y+</strong>
+            <span>Development career</span>
           </div>
           <div>
-            <strong>Type</strong>
-            <span>API and UI check</span>
+            <strong>AI</strong>
+            <span>Service and workflow</span>
           </div>
         </aside>
 
