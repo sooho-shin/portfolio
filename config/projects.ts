@@ -109,6 +109,30 @@ const narrowImages = [
   },
 ] as const;
 
+const personaChannelsOpsImages = [
+  {
+    src: "/images/work/persona-channels-ops/content.jpg",
+    alt: "Persona Channels Ops 콘텐츠 관리 화면의 발행된 글 목록",
+  },
+] as const;
+
+const cbtmonImages = [
+  { src: "/images/work/cbtmon/home.jpg", alt: "CBT몬 홈 화면의 시험 검색과 기출 문항 현황" },
+] as const;
+
+const photoMonsterImages = [
+  { src: "/images/work/photo-monster/home.jpg", alt: "포토 몬스터 홈 화면의 사진 보정 전후 비교" },
+  {
+    src: "/images/work/photo-monster/ai-tools.jpg",
+    alt: "포토 몬스터 AI 도구 목록 화면",
+    aspectRatio: "16 / 10",
+  },
+] as const;
+
+const dizeImages = [
+  { src: "/images/work/dize/home.jpg", alt: "DIZE 홈 화면의 날씨별 코디 추천" },
+] as const;
+
 export const projects: Project[] = [
   {
     slug: "persona-channels-ops",
@@ -154,6 +178,7 @@ export const projects: Project[] = [
       "주제·대본 생성에서 성과 분석까지 이어지는 콘텐츠 자동화 파이프라인 구축",
       "AI 생성 결과를 사람이 확인한 뒤 발행하는 운영 흐름 마련",
     ],
+    images: personaChannelsOpsImages,
   },
   {
     slug: "cbtmon",
@@ -194,6 +219,7 @@ export const projects: Project[] = [
       "약 10초 걸리던 유사 문제 검색을 HNSW 인덱스로 개선",
       "하나의 코드베이스로 웹과 iOS·Android 앱을 함께 개발",
     ],
+    images: cbtmonImages,
   },
   {
     slug: "photo-monster",
@@ -230,6 +256,7 @@ export const projects: Project[] = [
       "iOS 27에서 앱이 실행 직후 종료되던 문제를 UIScene 전환 플러그인으로 해결",
     ],
     result: ["웹·App Store·Google Play 출시", "App Store 심사 통과"],
+    images: photoMonsterImages,
   },
   {
     slug: "dize",
@@ -264,6 +291,7 @@ export const projects: Project[] = [
       "GitHub Actions로 검증·빌드·배포 과정을 자동화",
     ],
     result: ["Cloudflare 배포 자동화", "앱 OTA 업데이트 도입"],
+    images: dizeImages,
   },
   {
     slug: "mapbook",
